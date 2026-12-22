@@ -6,11 +6,11 @@
 
 ## 第一次安装
 
-需要有本私有仓库的读取权限，并在电脑上安装 Codex 和 [Node.js](https://nodejs.org/)（建议使用当前 LTS 版）。渲染脚本已包含 KaTeX，无需运行 `npm install`。
+本仓库已公开，无需登录 GitHub 即可查看和下载。使用前请在电脑上安装 Codex 和 [Node.js](https://nodejs.org/)（建议使用当前 LTS 版）。渲染脚本已包含 KaTeX，无需运行 `npm install`。
 
 ### 方法一 · 让 Codex 安装
 
-复制下面这段话给 Codex。如果当前 GitHub 账号无法访问私有仓库，可用方法二。
+复制下面这段话给 Codex。也可以按方法二下载 ZIP 手动安装。
 
 > 请使用 $skill-installer 从 https://github.com/cuiyuze0402/qcore-wechat 安装技能。SKILL.md 在仓库根目录，安装名为 qcore-wechat。请保留 agents、assets 和 scripts 目录，并检查 Node.js 是否可用。
 
