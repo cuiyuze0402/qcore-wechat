@@ -1,0 +1,13 @@
+/* 适用于新写的 Markdown 段落和小标题。模板固定区域保留行内样式。 */
+#nice {padding:0; font-size:14px; line-height:1.75; letter-spacing:1.5px; text-indent:0; color:#3e3e3e;}
+#nice > p, #nice > h2, #nice > h3, #nice > figcaption, #nice > .note {
+  box-sizing:border-box; text-indent:0; padding:0 10px; margin:0 0 1em;
+  line-height:1.75; letter-spacing:1.5px; overflow-wrap:anywhere;
+}
+#nice > p {font-size:14px; text-align:justify; text-align-last:left;}
+#nice > h2, #nice > h3 {font-size:16px; font-weight:bold; color:#3c36d4; text-align:left;}
+#nice > h2 .content, #nice > h3 .content {font-size:16px; line-height:1.75; letter-spacing:1.5px;}
+#nice figcaption, #nice > .note {font-size:12px; color:#637685; line-height:1.75; letter-spacing:1.5px; margin:0 0 12px;}
+#nice > h1 {padding:0 10px; line-height:1.75; letter-spacing:1.5px; text-indent:0;}
+
+#nice figcaption, #nice > .note, #nice .footnotes p, #nice .footnotes li {text-align:justify !important; text-align-last:left !important; text-justify:auto;}
