@@ -1,0 +1,4 @@
+interface:
+  display_name: "原界探索排版"
+  short_description: "按原界探索公众号模板排版科研稿件，生成内嵌图片的 Markdown 和离线审阅版"
+  default_prompt: "请用 $qcore-wechat 将这篇稿件按原界探索公众号规范排版，保留原文并生成 mdnice 和 HTML 两版。"
